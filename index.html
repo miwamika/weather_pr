@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#172b42">
+  <title>Погода | Weather</title>
+  <link rel="stylesheet" href="style.css">
+  <script src="script.js" defer></script>
+</head>
+<body>
+  <main class="app">
+    <header>
+      <div>
+        <p class="eyebrow">WEATHER / 03 DAYS</p>
+        <h1>Погода</h1>
+        <p class="subtitle">Прогноз на сегодня и два следующих дня</p>
+      </div>
+      <button id="refresh" class="button secondary" type="button" disabled>↻ Обновить</button>
+    </header>
+    <section class="panel controls">
+      <div class="section-title">
+        <h2>Мои города</h2>
+        <button id="geo" class="button secondary" type="button">⌖ Моё местоположение</button>
+      </div>
+      <p id="geo-status" class="hint" role="status"></p>
+      <nav id="cities" aria-label="Сохранённые города"></nav>
+      <form id="city-form" novalidate>
+        <label for="city-input">Добавить город</label>
+        <div class="form-row">
+          <div class="search">
+            <input id="city-input" placeholder="Например, Москва" autocomplete="off" aria-controls="suggestions" aria-describedby="search-message">
+            <ul id="suggestions" hidden></ul>
+          </div>
+          <button class="button primary" type="submit">Добавить</button>
+        </div>
+        <p id="search-message" class="hint" role="status"></p>
+      </form>
+    </section>
+    <section id="weather" class="panel forecast" aria-live="polite">
+      <p class="hint">Разрешите определить местоположение или добавьте город.</p>
+    </section>
+    <footer>Данные: <a href="https://open-meteo.com/" target="_blank" rel="noopener noreferrer">Open-Meteo</a> · Геоданные: <a href="https://www.geonames.org/" target="_blank" rel="noopener noreferrer">GeoNames</a></footer>
+  </main>
+</body>
+</html>
