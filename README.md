@@ -4,16 +4,6 @@
 
 Небольшое приложение прогноза погоды на чистых HTML, CSS и JavaScript. Источники данных: [Open-Meteo](https://open-meteo.com/en/docs) и [Geocoding API](https://open-meteo.com/en/docs/geocoding-api).
 
-## Запуск
-
-В PowerShell, находясь в папке проекта:
-
-```powershell
-python -m http.server 8000
-```
-
-Открыть http://localhost:8000. Для API нужен интернет. Ключ API и установка библиотек не нужны. Геолокация работает на localhost или HTTPS (GitHub Pages), а не на обычном HTTP по адресу другой машины.
-
 ## Что реализовано
 
 - Запрос геолокации при первом открытии. При отказе можно добавить город вручную.
